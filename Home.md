@@ -36,14 +36,6 @@ The [MHI2Q repo](https://github.com/maxim-smirnov/mhi2-carplay-cluster) (@maxim-
 | @maxim-smirnov / @luka-dev ([MHI2Q repo](https://github.com/maxim-smirnov/mhi2-carplay-cluster)) | Advice on building the APAC decoder for Tegra3; view on the C9 amp | Atmos decoding | Nothing |
 | @ProManiFest2122 ([K3346 repo](https://github.com/ProManiFest2122/mhi2-k3346-carplay-vc)) | Whether 5.1 work has started on K3346 | Avoid duplicate effort | Nothing |
 
-Message for @joeyQuery:
-
-> Hi @joeyQuery, I’m working on CarPlay 5.1 for Apple Music on MHI2\_ER\_AU37x\_P5089 (Tegra, external B&O amp). Your [issue #14](https://github.com/ProManiFest2122/mhi2-k3346-carplay-vc/issues/14) is the closest working result I’ve found. Could you share your hook source or binary, your amp type, the createMetadata field offsets, and how you handle the mpl5 handle? I don’t need Spotify, and I’m happy to send back test results.
-
-Message for @chefranov:
-
-> Hi @chefranov, I run your [AU37x mod](https://github.com/chefranov/mhi2-au37x-carplay) on P5089 and want to add CarPlay 5.1 audio as a separate LD\_PRELOAD library. Would you share the hook source, or tell me which AirPlay calls it intercepts and whether it chains to the next library? I won’t modify or redistribute your binaries.
-
 ### Equipment
 
 - The car, stationary, with a battery maintainer for long sessions. A bench unit can test loading and logs, but not the B&O speakers.
@@ -263,9 +255,3 @@ Logs are lost at reboot, and can contain phone numbers and contact names. Scrub 
 | Phone never uses type-103 | Check the `/info` reply against [`BUFFERED_AUDIO_PATH.md`](https://github.com/maxim-smirnov/mhi2-carplay-cluster/blob/main/docs/audio/BUFFERED_AUDIO_PATH.md) by @maxim-smirnov and both hooks’ order |
 | APAC decode too slow | Keep AAC stereo and consider the upmix instead |
 
-## What to do first
-
-1. Send the @joeyQuery and @chefranov messages.
-2. Run phase 0 and keep the backups and logs.
-3. Run phase 1.
-4. Use those results to write the phase 2 log-only hook.
